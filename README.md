@@ -14,7 +14,7 @@ New commands: `/profile`, `/relationship [character]`, `/remember content`, `/me
 1. Copy `.env.example` to `.env`.
 2. Set `DISCORD_TOKEN`, `DISCORD_CLIENT_ID`, `OPENAI_API_KEY`, and `DATABASE_URL`.
 3. Run `npm install`.
-4. Run `npm run register` once to publish slash commands.
+4. Run `npm run register` once to publish slash commands (the entry file is at the project root).
 5. Run `npm start`.
 
 Never commit `.env` or share bot/API/database credentials.

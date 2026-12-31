@@ -51,7 +51,7 @@ client.on(Events.InteractionCreate, async i => {
       case 'profile': return i.reply({content:profileText(),flags:MessageFlags.Ephemeral});
       case 'relationship': {
         const key=i.options.getString('character');
-        if(key){const p=relationships[key];return i.reply({content:`**${p.name}**\n${p.description}`,flags:MessageFlags.Ephemeral});}
+        if(key){const p=relationships[key];if(!p)return i.reply({content:'未找到呢個角色，請使用 /relationship 查看可選角色。',flags:MessageFlags.Ephemeral});return i.reply({content:`**${p.name}**\n${p.description}`,flags:MessageFlags.Ephemeral});}
         return i.reply({content:'**星引的人際關係**\n'+Object.values(relationships).map(p=>`**${p.name}**：${p.description}`).join('\n'),flags:MessageFlags.Ephemeral});
       }
       case 'remember': {

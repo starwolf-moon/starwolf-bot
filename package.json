@@ -5,8 +5,8 @@
   "type": "module",
   "description": "STARWOLF Discord companion bot",
   "scripts": {
-    "start": "node src/bot.js",
-    "register": "node src/register-commands.js"
+    "start": "node bot.js",
+    "register": "node register-commands.js"
   },
   "engines": {
     "node": ">=22.12.0"
